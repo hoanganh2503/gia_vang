@@ -1,38 +1,38 @@
 {
   "success": true,
-  "lastTime": "18:25",
-  "lastDate": "24/12/2026",
+  "lastTime": "08:31",
+  "lastDate": "25/12/2026",
   "items": [
     {
       "name": "BẠC MIẾNG PHÚ QUÝ 999 1 LƯỢNG",
       "unit": "VNĐ/LƯỢNG",
-      "buy": 1534000,
-      "sell": 1581000
+      "buy": 1541000,
+      "sell": 1589000
     },
     {
       "name": "BẠC THỎI PHÚ QUÝ 999 10 LƯỢNG, 5 LƯỢNG",
       "unit": "VNĐ/LƯỢNG",
-      "buy": 1534000,
-      "sell": 1581000
+      "buy": 1541000,
+      "sell": 1589000
     },
     {
       "name": "ĐỒNG BẠC MỸ NGHỆ PHÚ QUÝ 999",
       "unit": "VNĐ/LƯỢNG",
-      "buy": 1534000,
-      "sell": 1805000
+      "buy": 1541000,
+      "sell": 1813000
     },
     {
       "name": "BẠC THỎI PHÚ QUÝ 999 1KILO",
       "unit": "VNĐ/KG",
-      "buy": 40906564,
-      "sell": 42159895
+      "buy": 41093231,
+      "sell": 42373227
     },
     {
       "name": "BẠC 999 (MIẾNG - THANH - THỎI)",
       "unit": "VNĐ/LƯỢNG",
-      "buy": 1270530,
+      "buy": 1276330,
       "sell": null
     }
   ],
-  "fetchedAt": "2026-12-24T14:38:30.782Z"
+  "fetchedAt": "2026-12-25T06:04:38.945Z"
 }
